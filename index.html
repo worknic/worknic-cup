@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WORKNIC CUP — 3회, 2026.06</title>
+<meta name="description" content="WORKNIC CUP 2026 참가 신청. 페스툴·마끼타 진영 각 4팀 한정.">
+<meta property="og:title" content="WORKNIC CUP — 3회, 2026.06">
+<meta property="og:description" content="잠시 멈추고, 도구를 좋아하는 사람들과 함께 하는 시간.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cup.worknic.co.kr">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css">
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Spoqa Han Sans Neo', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #F4EFE6;
+    color: #1A1A1A;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+  }
+
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 80px 0; }
+
+  /* Inline SVG comma — single source of truth, scales perfectly */
+  .comma {
+    display: block;
+    margin: 0 auto;
+    color: #1A1A1A;
+  }
+
+  /* Top nav */
+  .topnav {
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+  .topnav .brand { font-weight: 700; letter-spacing: 0.08em; }
+  .topnav .links a {
+    color: #1A1A1A;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+  }
+  .topnav .links a:hover { opacity: 0.5; }
+
+  /* Hero */
+  .hero { text-align: center; padding: 60px 0 100px; }
+  .hero .comma {
+    width: 110px;
+    height: auto;
+    margin-bottom: 40px;
+  }
+  .hero .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.35em;
+    margin-bottom: 18px;
+    font-weight: 700;
+  }
+  .hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 18px;
+  }
+  .hero .subtitle {
+    font-size: 14px;
+    color: #5A5A5A;
+    margin-bottom: 8px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .hero .tagline {
+    font-size: 17px;
+    margin-bottom: 48px;
+    font-weight: 700;
+  }
+  .hero .actions {
+    display: inline-flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 0.5px solid #1A1A1A;
+  }
+  .btn-primary { background: #1A1A1A; color: #F4EFE6; }
+  .btn-primary:hover { background: #000; }
+  .btn-secondary { background: transparent; color: #1A1A1A; }
+  .btn-secondary:hover { background: #1A1A1A; color: #F4EFE6; }
+
+  .divider {
+    width: 32px;
+    height: 2px;
+    background: #BF8A30;
+    margin: 0 auto;
+  }
+
+  .eyebrow-sm {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    color: #1A1A1A;
+    text-align: center;
+    margin-bottom: 32px;
+    font-weight: 700;
+  }
+
+  /* Intro */
+  .intro { text-align: center; }
+  .intro .quote {
+    font-size: 22px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+    font-weight: 700;
+    color: #1A1A1A;
+  }
+  .intro p {
+    font-size: 15px;
+    color: #2A2A2A;
+    line-height: 2.0;
+    max-width: 520px;
+    margin: 0 auto;
+    font-weight: 500;
+  }
+  .intro .notice {
+    margin-top: 24px;
+    padding: 18px 22px;
+    background: #FBF8F2;
+    border-left: 3px solid #BF8A30;
+    border-radius: 2px;
+    font-size: 14px;
+    color: #1A1A1A;
+    line-height: 1.9;
+    text-align: left;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 500;
+  }
+
+  /* Brand camps — text wordmarks with brand colors */
+  .camps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .camp {
+    background: #FBF8F2;
+    padding: 32px 28px;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .camp.festool { border-top: 3px solid #00853E; }
+  .camp.makita { border-top: 3px solid #D80027; }
+  .camp .label {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    color: #1A1A1A;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  .wordmark {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 20px;
+    line-height: 1;
+  }
+  .wordmark.festool { color: #00853E; }
+  .wordmark.makita { color: #D80027; }
+  .camp .info {
+    font-size: 14px;
+    line-height: 2.0;
+    font-weight: 500;
+    color: #1A1A1A;
+  }
+
+  /* Schedule */
+  .schedule-box {
+    background: #FBF8F2;
+    padding: 32px 36px;
+    border-radius: 4px;
+  }
+  .schedule-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 16px 0;
+  }
+  .schedule-row + .schedule-row { border-top: 0.5px solid rgba(26,26,26,0.12); }
+  .schedule-row .day {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    color: #BF8A30;
+    font-weight: 700;
+    margin-right: 16px;
+  }
+  .schedule-row .desc { font-size: 15px; font-weight: 500; }
+  .schedule-row .time { font-size: 14px; color: #3A3A3A; font-weight: 500; }
+
+  /* Prize */
+  .prize-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .prize-card {
+    padding: 32px 28px;
+    border-radius: 4px;
+  }
+  .prize-card.participant { background: #FBF8F2; }
+  .prize-card.champion { background: #1A1A1A; color: #F4EFE6; }
+  .prize-card .label {
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    margin-bottom: 18px;
+    font-weight: 700;
+  }
+  .prize-card.participant .label { color: #1A1A1A; }
+  .prize-card.champion .label { color: #BF8A30; }
+  .prize-card .content {
+    font-size: 14px;
+    line-height: 2.1;
+    font-weight: 500;
+  }
+  .prize-note {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 13px;
+    color: #3A3A3A;
+    font-weight: 500;
+  }
+
+  /* Form */
+  .form-section { padding: 100px 0 80px; }
+  .form-eyebrow { text-align: center; margin-bottom: 18px; }
+  .form-eyebrow .comma { width: 48px; height: auto; }
+  .form-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .form-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #3A3A3A;
+    margin-bottom: 64px;
+    line-height: 1.95;
+    font-weight: 500;
+  }
+
+  .form-group { margin-bottom: 36px; }
+  .form-group-title {
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    color: #1A1A1A;
+    margin-bottom: 18px;
+    font-weight: 700;
+    padding-bottom: 10px;
+    border-bottom: 0.5px solid rgba(26,26,26,0.2);
+  }
+  .form-helper {
+    font-size: 13px;
+    color: #5A5A5A;
+    margin-bottom: 16px;
+    line-height: 1.7;
+    font-weight: 500;
+  }
+  .field { margin-bottom: 18px; }
+  .field label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #1A1A1A;
+    font-weight: 500;
+  }
+  .field label .req { color: #BF8A30; margin-left: 4px; }
+  .field input,
+  .field select,
+  .field textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #FFFFFF;
+    border: 0.5px solid rgba(26,26,26,0.25);
+    border-radius: 2px;
+    color: #1A1A1A;
+    font-weight: 500;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .field input:focus,
+  .field select:focus,
+  .field textarea:focus {
+    outline: none;
+    border-color: #1A1A1A;
+    background: #FBF8F2;
+  }
+  .field input::placeholder,
+  .field textarea::placeholder {
+    color: #999;
+    font-weight: 400;
+  }
+  .field textarea { resize: vertical; min-height: 90px; }
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .player-card {
+    background: #FBF8F2;
+    padding: 22px 22px 8px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+  }
+  .player-card .player-num {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: #1A1A1A;
+    margin-bottom: 14px;
+    font-weight: 700;
+  }
+
+  .checkbox-field {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+    font-weight: 500;
+    color: #1A1A1A;
+  }
+  .checkbox-field input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: #1A1A1A;
+    flex-shrink: 0;
+  }
+
+  .submit-row { text-align: center; margin-top: 40px; }
+  .submit-btn {
+    background: #1A1A1A;
+    color: #F4EFE6;
+    border: none;
+    padding: 16px 48px;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .submit-btn:hover { background: #000; }
+  .submit-btn:disabled { background: #888; cursor: not-allowed; }
+  .form-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #5A5A5A;
+    font-weight: 500;
+  }
+
+  /* Success message */
+  .success-message {
+    display: none;
+    text-align: center;
+    padding: 80px 0;
+  }
+  .success-message.active { display: block; }
+  .success-message .comma {
+    width: 70px;
+    height: auto;
+    margin: 0 auto 28px;
+  }
+  .success-message h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  .success-message p {
+    font-size: 14px;
+    color: #3A3A3A;
+    line-height: 1.9;
+    max-width: 420px;
+    margin: 0 auto;
+    font-weight: 500;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 64px 0 48px;
+    border-top: 0.5px solid rgba(26,26,26,0.15);
+    margin-top: 40px;
+  }
+  footer .comma {
+    width: 32px;
+    height: auto;
+    margin-bottom: 18px;
+  }
+  footer .tagline {
+    font-size: 12px;
+    margin-bottom: 8px;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+  }
+  footer .signature {
+    font-size: 12px;
+    color: #5A5A5A;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    margin-bottom: 28px;
+  }
+  footer .contact-block {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 0.5px solid rgba(26,26,26,0.1);
+    display: flex;
+    justify-content: center;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  footer .contact-item { text-align: center; }
+  footer .contact-label {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #5A5A5A;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  footer .contact-value {
+    font-size: 13px;
+    color: #1A1A1A;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  footer .contact-value a {
+    color: #1A1A1A;
+    text-decoration: none;
+  }
+  footer .rights {
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 0.5px solid rgba(26,26,26,0.08);
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 0.04em;
+    line-height: 1.9;
+    font-weight: 500;
+  }
+
+  @media (max-width: 600px) {
+    section { padding: 56px 0; }
+    .hero { padding: 32px 0 64px; }
+    .hero .comma { width: 90px; margin-bottom: 28px; }
+    .hero h1 { font-size: 38px; }
+    .hero .tagline { font-size: 15px; }
+    .intro .quote { font-size: 18px; }
+    .wordmark { font-size: 24px; }
+    .camps,
+    .prize-grid { grid-template-columns: 1fr; }
+    .field-row { grid-template-columns: 1fr; }
+    .topnav .links a { margin-left: 12px; font-size: 11px; }
+    .form-title { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ──────────────────────────────────
+     Reusable comma SVG symbol
+     - Vector path extracted directly from
+       Hani's hand-drawn AI source
+     - fill="currentColor" so color is
+       controlled via CSS (.comma { color })
+     ────────────────────────────────── -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="comma" viewBox="0 60 580 700">
+      <path fill="currentColor" fill-rule="evenodd" d="M 293.167969 747.644531 C 283.191406 747.644531 273.191406 748.027344 263.238281 747.53125 C 254.058594 747.074219 245.058594 745.191406 237.347656 739.613281 C 232.484375 736.089844 228.921875 731.695312 227.964844 725.476562 C 226.851562 718.246094 225.5 711.058594 224.261719 703.847656 C 223.78125 701.046875 224.589844 699.144531 227.492188 697.984375 C 235.65625 694.714844 243.886719 691.542969 251.800781 687.726562 C 261.144531 683.222656 271.878906 681.511719 279.523438 673.480469 C 286.515625 666.136719 294.0625 659.328125 301.179688 652.101562 C 309.089844 644.066406 317.089844 636.085938 324.503906 627.601562 C 330.949219 620.230469 336.636719 612.199219 342.640625 604.441406 C 343.144531 603.792969 343.566406 603.054688 343.898438 602.300781 C 346.59375 596.230469 345.941406 595.277344 339.371094 595.8125 C 320.054688 597.382812 300.847656 595.875 281.683594 593.625 C 272.117188 592.503906 262.46875 591.636719 253.085938 589.609375 C 245.199219 587.910156 237.429688 585.199219 229.992188 582.039062 C 220.0625 577.820312 210.554688 572.632812 200.78125 568.039062 C 179.890625 558.214844 159.085938 548.488281 140.414062 534.414062 C 126.851562 524.1875 113.949219 513.34375 101.445312 501.921875 C 75.390625 478.117188 54.820312 450.175781 38.5625 418.960938 C 32.8125 407.921875 27.289062 396.757812 21.332031 385.832031 C 12.269531 369.203125 11.847656 352.527344 19.019531 335.015625 C 23.476562 324.128906 26.363281 312.597656 30.097656 301.402344 C 37.5625 279.035156 44.816406 256.628906 55.867188 235.597656 C 60.777344 226.253906 63.488281 215.777344 67.65625 206.007812 C 69.179688 202.433594 71.484375 198.808594 74.367188 196.265625 C 86.082031 185.945312 97.871094 175.65625 110.234375 166.136719 C 116.207031 161.539062 123.511719 158.679688 130.214844 155.035156 C 141.4375 148.9375 152.601562 142.730469 163.902344 136.78125 C 175.542969 130.652344 187.441406 125.324219 200.453125 122.429688 C 218.59375 118.398438 236.550781 113.566406 254.5625 108.96875 C 257.605469 108.191406 260.480469 106.773438 263.496094 105.847656 C 267.59375 104.585938 271.84375 102.28125 275.867188 102.578125 C 292.558594 103.816406 308.441406 98.265625 324.777344 97.515625 C 339.320312 96.851562 353.972656 97.75 368.535156 98.636719 C 378.292969 99.226562 388.21875 100.082031 397.621094 102.546875 C 404.953125 104.472656 411.988281 108.4375 418.449219 112.597656 C 427.785156 118.609375 436.480469 125.617188 445.449219 132.199219 C 446.253906 132.789062 447.113281 133.320312 447.84375 133.992188 C 455.363281 140.929688 463.125 147.636719 470.261719 154.953125 C 474 158.792969 476.679688 163.679688 479.746094 168.15625 C 482.332031 171.925781 484.738281 175.816406 487.316406 179.597656 C 492.078125 186.585938 496.628906 193.75 501.777344 200.445312 C 508.457031 209.132812 515.742188 217.351562 522.550781 225.945312 C 525.519531 229.683594 528.769531 233.519531 530.488281 237.867188 C 536.582031 253.304688 542.566406 268.816406 547.691406 284.59375 C 560.339844 323.546875 566.253906 363.847656 569.441406 404.496094 C 570.199219 414.171875 567.53125 424.28125 565.425781 433.972656 C 562.148438 449.082031 559.128906 464.402344 553.949219 478.902344 C 546.96875 498.425781 538.074219 517.261719 529.945312 536.371094 C 524.089844 550.136719 518.9375 564.28125 512.027344 577.5 C 503.664062 593.507812 493.886719 608.785156 484.503906 624.25 C 479.347656 632.753906 474.609375 641.742188 468.144531 649.179688 C 457.0625 661.925781 444.800781 673.652344 432.96875 685.742188 C 429.835938 688.941406 426.4375 691.886719 423.183594 694.96875 C 406.265625 710.988281 388.839844 726.527344 368.542969 738.058594 C 360.816406 742.449219 351.390625 744.871094 342.46875 745.933594 C 326.152344 747.871094 309.640625 748.125 293.207031 749.082031 C 293.195312 748.605469 293.183594 748.125 293.167969 747.644531"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- 상단 메뉴 -->
+<div class="container">
+  <nav class="topnav">
+    <div class="brand">WORKNIC CUP</div>
+    <div class="links">
+      <a href="#schedule">일정</a>
+      <a href="#prize">선물</a>
+      <a href="#apply">참가 신청</a>
+    </div>
+  </nav>
+</div>
+
+<!-- 히어로 -->
+<div class="container">
+  <section class="hero">
+    <svg class="comma" viewBox="0 60 580 700" aria-label="WORKNIC"><use href="#comma"/></svg>
+    <div class="eyebrow">3회 · 2026.06.05–06</div>
+    <h1>WORKNIC CUP</h1>
+    <p class="subtitle">도구와 함께 하는 워크닉 컵</p>
+    <p class="tagline">참가 신청 안내</p>
+    <div class="actions">
+      <a href="#apply" class="btn btn-primary">참가 신청</a>
+      <a href="#schedule" class="btn btn-secondary">일정 보기</a>
+    </div>
+  </section>
+</div>
+
+<!-- 인트로 -->
+<div class="container">
+  <div class="divider"></div>
+  <section class="intro">
+    <p class="quote">잠시 멈추고,<br>도구를 좋아하는 사람들과 함께<br>하는 시간을 경험하세요.</p>
+    <p>WORKNIC CUP은 매년 도구의 축제 기간에 열리는 단 한 번의 경기입니다.<br>페스툴 진영과 마끼타 진영, 각 4팀이 한정 출전합니다.<br>경기는 3인 출전 · 2인 교체 방식으로 진행됩니다.</p>
+    <p class="notice">참가 신청 후 선정되어 선수 명단에 오른 모든 분께<br>워크닉 선수등록 키트를 전원 증정합니다.</p>
+  </section>
+</div>
+
+<!-- 진영 -->
+<div class="container">
+  <section>
+    <div class="eyebrow-sm">참가 진영</div>
+    <div class="camps">
+      <div class="camp festool">
+        <div class="label">A 진영</div>
+        <div class="wordmark festool">FESTOOL</div>
+        <div class="info">4팀 한정<br>등번호 01–20</div>
+      </div>
+      <div class="camp makita">
+        <div class="label">B 진영</div>
+        <div class="wordmark makita">MAKITA</div>
+        <div class="info">4팀 한정<br>등번호 21–40</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 일정 -->
+<div class="container" id="schedule">
+  <section>
+    <div class="eyebrow-sm">일정</div>
+    <div class="schedule-box">
+      <div class="schedule-row">
+        <div><span class="day">1일차</span><span class="desc">6.5 (금) · 예선 토너먼트</span></div>
+        <div class="time">14:00–17:00</div>
+      </div>
+      <div class="schedule-row">
+        <div><span class="day">2일차</span><span class="desc">6.6 (토) · 결승 + 시상</span></div>
+        <div class="time">14:00–16:00</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 선물 -->
+<div class="container" id="prize">
+  <section>
+    <div class="eyebrow-sm">선물</div>
+    <div class="prize-grid">
+      <div class="prize-card participant">
+        <div class="label">참가 전원</div>
+        <div class="content">워크닉 선수등록 키트<br>쉼표 티셔츠 · 조끼 · 캡<br>스티커팩</div>
+      </div>
+      <div class="prize-card champion">
+        <div class="label">우승팀</div>
+        <div class="content">챔피언 스티커팩 5장<br>페스툴 프리미엄 제품<br>마끼타 프리미엄 제품<br>하세가와 프리미엄 제품</div>
+      </div>
+    </div>
+    <p class="prize-note">상세 모델은 참가 신청 이메일로 안내드립니다.</p>
+  </section>
+</div>
+
+<!-- 참가 신청 -->
+<div class="container" id="apply">
+  <section class="form-section">
+
+    <div class="form-eyebrow">
+      <svg class="comma" viewBox="0 60 580 700" aria-hidden="true"><use href="#comma"/></svg>
+    </div>
+    <h2 class="form-title">참가 신청</h2>
+    <p class="form-subtitle">
+      신청 마감 · 2026.05.22 (금)<br>
+      진영별 4팀 선정 · 5월 25일(월) 이전 개별 안내
+    </p>
+
+    <form id="cup-form" action="https://formspree.io/f/xqendzdj" method="POST">
+
+      <input type="hidden" name="_subject" value="[WORKNIC CUP 2026] 신규 참가 신청">
+      <input type="hidden" name="회차" value="3회 / 2026.06">
+
+      <!-- 팀 정보 -->
+      <div class="form-group">
+        <div class="form-group-title">팀 정보</div>
+
+        <div class="field">
+          <label>팀명<span class="req">*</span></label>
+          <input type="text" name="팀명" required placeholder="예: 목수다섯">
+        </div>
+
+        <div class="field">
+          <label>진영 선택<span class="req">*</span></label>
+          <select name="진영" required>
+            <option value="">선택해주세요</option>
+            <option value="FESTOOL">FESTOOL 진영 (등번호 01–20)</option>
+            <option value="MAKITA">MAKITA 진영 (등번호 21–40)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>소속</label>
+          <input type="text" name="소속" placeholder="선택 사항">
+        </div>
+      </div>
+
+      <!-- 대표자 -->
+      <div class="form-group">
+        <div class="form-group-title">대표자</div>
+
+        <div class="field">
+          <label>성함<span class="req">*</span></label>
+          <input type="text" name="대표 성함" required>
+        </div>
+
+        <div class="field">
+          <label>연락처<span class="req">*</span></label>
+          <input type="tel" name="대표 연락처" required placeholder="010-0000-0000">
+        </div>
+
+        <div class="field">
+          <label>이메일<span class="req">*</span></label>
+          <input type="email" name="대표 이메일" required placeholder="결과 안내가 발송됩니다">
+        </div>
+      </div>
+
+      <!-- 팀원 -->
+      <div class="form-group">
+        <div class="form-group-title">팀원 5인 · 출전 3인 + 교체 2인</div>
+        <p class="form-helper">대표자 외 팀원의 성함과 연락처를 입력해주세요.</p>
+
+        <div class="player-card">
+          <div class="player-num">선수 02</div>
+          <div class="field-row">
+            <div class="field">
+              <label>성함<span class="req">*</span></label>
+              <input type="text" name="선수2 성함" required>
+            </div>
+            <div class="field">
+              <label>연락처</label>
+              <input type="tel" name="선수2 연락처" placeholder="010-0000-0000">
+            </div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-num">선수 03</div>
+          <div class="field-row">
+            <div class="field">
+              <label>성함<span class="req">*</span></label>
+              <input type="text" name="선수3 성함" required>
+            </div>
+            <div class="field">
+              <label>연락처</label>
+              <input type="tel" name="선수3 연락처" placeholder="010-0000-0000">
+            </div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-num">선수 04 · 교체</div>
+          <div class="field-row">
+            <div class="field">
+              <label>성함<span class="req">*</span></label>
+              <input type="text" name="선수4 성함" required>
+            </div>
+            <div class="field">
+              <label>연락처</label>
+              <input type="tel" name="선수4 연락처" placeholder="010-0000-0000">
+            </div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-num">선수 05 · 교체</div>
+          <div class="field-row">
+            <div class="field">
+              <label>성함<span class="req">*</span></label>
+              <input type="text" name="선수5 성함" required>
+            </div>
+            <div class="field">
+              <label>연락처</label>
+              <input type="tel" name="선수5 연락처" placeholder="010-0000-0000">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 한 줄 메시지 -->
+      <div class="form-group">
+        <div class="form-group-title">한 줄 메시지</div>
+        <div class="field">
+          <label>워크닉에 한마디 (선택, 200자)</label>
+          <textarea name="한마디" maxlength="200" placeholder="LOGBOOK에 발췌 수록될 수 있습니다."></textarea>
+        </div>
+      </div>
+
+      <!-- 동의 -->
+      <div class="form-group">
+        <div class="form-group-title">동의 사항</div>
+
+        <label class="checkbox-field">
+          <input type="checkbox" name="안전 동의" value="동의" required>
+          <span>경기 중 안전에 관한 책임은 각 팀이 부담함에 동의합니다. <span class="req">*</span></span>
+        </label>
+
+        <label class="checkbox-field">
+          <input type="checkbox" name="촬영 동의" value="동의" required>
+          <span>현장 사진·영상 촬영 및 워크닉 채널·LOGBOOK 사용에 동의합니다. <span class="req">*</span></span>
+        </label>
+
+        <label class="checkbox-field">
+          <input type="checkbox" name="등록부 동의" value="동의" required>
+          <span>등록부 명단 등재에 동의합니다. <span class="req">*</span></span>
+        </label>
+
+        <label class="checkbox-field">
+          <input type="checkbox" name="소식 수신" value="동의">
+          <span>워크닉 소식을 이메일로 받습니다. (선택)</span>
+        </label>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="submit-btn" id="submit-btn">신청서 제출</button>
+        <p class="form-note">제출 후 자동 응답 메일이 발송됩니다.</p>
+      </div>
+
+    </form>
+
+    <div class="success-message" id="success">
+      <svg class="comma" viewBox="0 60 580 700" aria-hidden="true"><use href="#comma"/></svg>
+      <h2>접수가 도착했습니다.</h2>
+      <p>
+        순번에 따라 진영별 4팀 선정 후<br>
+        개별 안내드리겠습니다.<br><br>
+        선정 결과는 5월 25일(월) 이전<br>
+        대표 이메일과 연락처로 알려드립니다.
+      </p>
+    </div>
+
+  </section>
+</div>
+
+<!-- 푸터 -->
+<footer>
+  <div class="container">
+    <svg class="comma" viewBox="0 60 580 700" aria-hidden="true"><use href="#comma"/></svg>
+    <p class="tagline">도구를 고르는 기준은, 결국 삶의 태도입니다.</p>
+    <p class="signature">포천 WORKNIC</p>
+
+    <div class="contact-block">
+      <div class="contact-item">
+        <div class="contact-label">대표번호</div>
+        <div class="contact-value">
+          <a href="tel:1833-3640">1833-3640</a><br>
+          <span style="font-size: 11px; color: #5A5A5A;">평일 08:00–16:00</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="rights">
+      © 2026 WORKNIC. All rights reserved.<br>
+      본 페이지의 모든 콘텐츠 · 디자인 · 텍스트 · 이미지는 워크닉의 자산이며,<br>
+      무단 복제 · 인용 · 재배포를 금합니다.
+    </p>
+  </div>
+</footer>
+
+<script>
+  const form = document.getElementById('cup-form');
+  const success = document.getElementById('success');
+  const submitBtn = document.getElementById('submit-btn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = '제출 중...';
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        form.style.display = 'none';
+        success.classList.add('active');
+        window.scrollTo({ top: success.offsetTop - 80, behavior: 'smooth' });
+      } else {
+        throw new Error('Submit failed');
+      }
+    } catch (err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = '신청서 제출';
+      alert('일시적 오류가 발생했습니다. 잠시 후 다시 시도해주세요.\n계속될 경우 cup@worknic.co.kr 로 직접 신청해주세요.');
+    }
+  });
+</script>
+
+</body>
+</html>
